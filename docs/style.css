@@ -1,4 +1,4 @@
-/* ウルティマ シリーズ 日本語化プロジェクト — 共通スタイル */
+/* トゥー・ワールド シリーズ 日本語化プロジェクト — 共通スタイル */
 :root {
   --bg: #0b0b12;
   --panel: #14142a;
@@ -72,6 +72,7 @@ code { background: #1e1e3a; padding: 1px 6px; border-radius: 3px; font-size: 0.9
 .shots { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; margin: 16px 0; }
 .shots figure { margin: 0; background: #000; border: 1px solid var(--line); }
 .shots img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: fill; image-rendering: pixelated; }
+.shots.wide img { aspect-ratio: 16 / 9; image-rendering: auto; }
 .shots figcaption { padding: 6px 10px; font-size: 0.88rem; color: var(--muted); }
 .waw { margin: 16px 0; max-width: 600px; background: #000; border: 1px solid var(--line); }
 .waw img { display: block; width: 100%; height: auto; }
